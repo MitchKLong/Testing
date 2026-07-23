@@ -15,13 +15,11 @@ public class Main {
         int len = sortNumbers.length;
         for (int i = 0; i < len; ++i){
             int[] sortingArray = sortNumbers[i];
-            System.out.println("Old Array");
-            System.out.print(Arrays.toString(sortingArray));
-            System.out.println();
+            System.out.print("Old Array" + Arrays.toString(sortingArray) + '\n');
+
             BubbleSort.bubbleSort(sortingArray);
-            System.out.println("New Array");
-            System.out.print(Arrays.toString(sortingArray));
-            System.out.println();
+
+            System.out.print("New Array" + Arrays.toString(sortingArray) + '\n' + '\n');
         }
     }
 }
